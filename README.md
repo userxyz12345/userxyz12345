@@ -8,12 +8,9 @@ I like coding and making small projects.
 ## About Me
 - I enjoy coding 💻  
 - I like sketching 🎨  
-- I play tennis 🎾  
+- I play badminton 🎾  
 - I listen to Stray Kids 🎶  
-- I love dogs 🐶  
-
-## Fun Fact
-I made my own markup language (TLML) at 13.
-
+- I love dogs 🐶
+- 
 ## Contact
 Email: [tahreematifa@gmail.com](mailto:tahreematifa@gmail.com)
