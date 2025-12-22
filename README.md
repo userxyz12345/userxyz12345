@@ -11,6 +11,6 @@ I like coding and making small projects.
 - I play badminton 🎾  
 - I listen to Stray Kids 🎶  
 - I love dogs 🐶
-- 
+ 
 ## Contact
 Email: [tahreematifa@gmail.com](mailto:tahreematifa@gmail.com)
